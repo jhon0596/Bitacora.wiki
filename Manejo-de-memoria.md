@@ -11,4 +11,4 @@
 ## Abstracción de memoria
 ### Tiene un limite base para ubicar, verifica si el espacio esta vació(0) o lleno(1), ubicación dinámica y se da la multiprogramación.
 ## Memoria Virtual
-###Se usa la paginación con espacios de tamaño fijo.
+### Se usa la paginación con espacios de tamaño fijo.
