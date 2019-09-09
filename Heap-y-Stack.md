@@ -1,3 +1,3 @@
 # Heap y Stack
 ### Estructura de los programas en memoria: memory layout en c++
-### https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwja9YKuzMLkAhUGnFkKHbVDC3kQjRx6BAgBEAQ&url=%2Furl%3Fsa%3Di%26source%3Dimages%26cd%3D%26ved%3D%26url%3D%252Furl%253Fsa%253Di%2526source%253Dimages%2526cd%253D%2526ved%253D2ahUKEwjB6fWqzMLkAhXjzVkKHX21CTkQjRx6BAgBEAQ%2526url%253Dhttps%25253A%25252F%25252Fmedium.com%25252F%252540nickteixeira%25252Fstack-vs-heap-whats-the-difference-and-why-should-i-care-5abc78da1a88%2526psig%253DAOvVaw17jIfPQ_NZKoUhkSZwe4Tu%2526ust%253D1568079188616787%26psig%3DAOvVaw17jIfPQ_NZKoUhkSZwe4Tu%26ust%3D1568079188616787&psig=AOvVaw17jIfPQ_NZKoUhkSZwe4Tu&ust=1568079188616787
+###
