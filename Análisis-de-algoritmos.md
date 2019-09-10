@@ -46,7 +46,42 @@ Se puede predecir el rendimiento, para mejorar su funcionamiento
 * Complejidad de espacio
 ## Complejidad en tiempo
 ### 
-Depende del tamaño del algoritmo, operaciones primitivas(base). Estimación de operaciones elementales, analizar donde crece la función.
+Depende del tamaño del algoritmo, operaciones primitivas(base). Estimación de operaciones elementales, analizar donde crece la función. Se analiza el mejor, el peor y el caso intermedio, segun el nivel de complejidad.
+## Notación Asintética
+###
+Analizar el limite del algoritmo(variar el input, hacer el input mas grande, entre otras situaciones).
+La notación esta dada por el Big O.
+# Algoritmos de búsqueda
+## Búsqueda Secuencial
+###
+Es el mas simple tiene una complejidad de O(n)
+## Búsqueda Binaria
+###
+* el input es ordenado
+* usa un middle
+* complejidad de O(log n)
+## Búsqueda por interpolación
+###
+* es una modificación del algoritmo de búsqueda binaria
+* tiene un mejor middle
+* complejidad O(n)
+## Hash
+###
+* Usa una llave para obtener un indice
+* mapea un conjunto grande de datos en slots pequeños
+* método rápido de búsqueda
+* misma llave genera el mismo indice 
+## Tipos de calculo de indice
+### 
+* Restas sucesivas
+* Aritmética modular
+* mid-square method
+* método de truncacion
+* folding method
+## Colisiones
+###
+Mayor problema del hash, no se pueden evitar, se debe de escoger la mejor función para una situación y reducir las colisiones. 
+
 
 
 
