@@ -39,4 +39,47 @@ en medio del caos surge tres metodos
 *
 *
 1996 sale la primera version de uml
+porque es necesario modelar
+comunicar en caso de que alguien deje el proyecto
+visualizacion y controlar
+entender 
+para gestionar riesgos
+porque se modela, ya que es una tecnica de ingenieria
+modelo:simplificacion de la realidad(abstraccion)
+uml compuesto por tres modelos
+* modelo funcional
+* modelo de objetos
+* modelo dinamico
+cada modelo es compuesto por diferentes diagramas
+diagramas de casos de usos: campura el sistemas, subsistema, clases o componentes usados por el usuario
+"include": se da cuando una funcionalidad depende de otra
+"extend": una ejecucion de una funcion puede hacer que se ejecute otra funcion
+diagrama de clases(modelo de objeto): tambien conocido como vista estatica, incluye la esstructura de los datos y las operaciones de los datos.
+agregacion relacion debil
+composicion relacion fuerte
+generalizacion: herencia
+diagrama de componentes(modelo de objetos): es un diagrama de modulos del sistema
+diagrama de despiegue(modelo de objetos): tiene los paquetes para que funcione el sistema
+diagrama de secuencia(modelo dinamico): se utiliza para formalizar el comportamiento del sistema, viendo la comunicacion entre los objetos para la solicitud del usuario
+
+
+
+###patrones de diseño
+es una regularidad incernible en el mundo 
+es una solucion general reutilizable a un problema comun en un contexto especifico en el contexto de diseño de software
+principales elementos de un patron: nombre, problema(cuando aplica), solucion y consecuencias(positivo o negativo de usar el patron)
+
+los patrones se clasifican en dos  categorias
+proposito(tipos:creacionales, estructurales y comportamiento) que hace y alcance(clases u objetos)
+creacionales: como se crea el objeto
+estructural: composion entre clases y objetos
+comportamiento: interaccion entre clases u objetos para agregar una nueva funcionalidad.
+patrones creacionales: abstraen el proceso de instanciacion, encapsula la creacion del objeto.
+##builder proposito: separa la construccion de un objeto completo en partes  
+patrones estucturales
+describe como la composion de objetos y clases para proveer nuevas funcionalidades
+facade: interfaz unificada para las interfaces de subsistemas
+adapter: convierte que dos objetos o clases que no son compatibles se comuniquen
+patronees de comportamiento
+observer
 
