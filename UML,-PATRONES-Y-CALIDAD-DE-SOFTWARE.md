@@ -126,6 +126,71 @@ viscosidad: hacer las cosas bien es mas dificil que hacerlo de mala manera.
 complejidad innecesaria: contiene elementos que casi no se usan.
 repeticion innecesaria: estructuras repetidad que se pueden porner en un solo lugar.
 opacidad: el codigo es dificil de entender
+19/09/2019
+# tecnicas de diseño de algoritmos
+## algoritmos geneticos
+se usan para la optimizacion de sistemas y resolver problemas de ingenieria
+basado en los procesos de evolucion
+basado en conceptos: seleccion natural
+mutacion
+herencia genetica
+
+son algoritmos de busqueda heuristicos adaptativos basados en genetica
+factor de busqueda random para optimizar problemas (random + analisis de de informacion historica)
+simula el proceso de seleccion natural
+herencia mutacion seleccion y recombinacion
+
+como se define un algoritmo
+representacion genetica para solucion del problema
+escoger o elaborar una funcion fitness
+celula: cadena de adn
+cromosoma: bloques de adn
+genotipos: coleccion de genes responsable de un rasgo particular
+reproduccion: combinacion de genes de padres
+mutacion: errores durante la reproduccion
+fitness:que tanto puede reproducirse un individuo antes de morir
+como trabaja
+inicia con una poblacion random (primera generacion)
+calculo de fitness de cada individuo
+se selecciona los mejores individuos para reproducirlos
+se combinan los individuos para obtener nuevos individuos
+se pueden descartar los nuevos individuos por su fitness bajo
+cuando se detiene un algoritmo genetico
+decidir el numero de generaciones
+cuando no exista cambio en el material genetico en la poblacion
+cuando encuentre la solucion con ciertas condiciones del individuo
+en un algoritmo genetico puede que no encuentre la solucion
+
+individuo: posible solucion
+poblacion: grupo de individuos
+espacio de busqueda: todas las posibles soluciones al problema
+cromosoma: identificador de un individuo
+rasgo: aspecto asociado a un individuo
+genoma: coleccion de cromosomas de un individuo
+
+representacion de la solucion
+la representacion de la solucion es con array de bits
+vector de bits: arreglo que guarda bits
+algunos lenguajes no tiene la representacion de un bit sino en bits
+hacer uso eficiente de los recursos
+
+bit vector: usado en compresion de data y encriptacion de algoritmos
+
+funcion de fitness
+
+permite medir la calidad de todas las posibles soluciones, lo cual nos dice cuales soluciones tienen posibilidad de reproducirse y sobrevivir
+
+poblacioninicial> seleccion> cruzar> mutacion>introducir a la poblacion> termino?
+
+poblacion inicial es random y el tamaño depende del problema, y puede mantenerse o aumentar depende si eliminamos o no individuos, poblacion grandes requiere muchos recursos computacionales
+
+proceso de seleccion: los individuos son seleccionados con el valor de su fitness
+
+reproduccion: se hace mediante le cruce la mutacion y la inversion
+para una nueva solucion se escogen partes de los padres(una parte del array de los padres)
+mutacion:tiene una probabilidad baja, selecciona un bit random y se le agrega un 1 y se descarta el overflow
+inversion:la probabilidad mas baja que la mutacion, se selecciona una cadena de bits y se le aplica el complemento
+
 
 
 
