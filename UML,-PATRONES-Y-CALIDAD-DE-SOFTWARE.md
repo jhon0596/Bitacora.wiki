@@ -191,6 +191,28 @@ para una nueva solucion se escogen partes de los padres(una parte del array de l
 mutacion:tiene una probabilidad baja, selecciona un bit random y se le agrega un 1 y se descarta el overflow
 inversion:la probabilidad mas baja que la mutacion, se selecciona una cadena de bits y se le aplica el complemento
 
+24/09/2019
+diseño es un plan de como se deberia ver un producto
+tecnicas de diseño de algoritmo
+## divide y venceras
+divide el problema en subproblemas y resolver los subproblemas y mediante recursividad obtener la solucion al combinar las soluciones de los subproblemas.
+caso recursivo es cuando un subproblema es basico y no se puede dividir mas
+(actuacion de divide y venceras)
+
+caracteristicas
+posibilidad de aplicar recursividad, cada llamado es un subproblema, es eficiente y puede trabajar en paralelo
+ejemplos busqueda binaria, mergesort
+
+## backtraking
+forma metodica de probar varias secuencias de decisiones para encontrar una solucion
+
+el problema se puede representar como un arbol y es un algoritmo recursivo
+el problema consiste en nodos y accciones y las acciones es pasar de un nodo a otro
+(actuacion de backtraking)
+
+## programacion dinamica
+
+
 
 
 
