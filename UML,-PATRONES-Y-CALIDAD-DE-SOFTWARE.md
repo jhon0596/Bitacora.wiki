@@ -209,8 +209,46 @@ forma metodica de probar varias secuencias de decisiones para encontrar una solu
 el problema se puede representar como un arbol y es un algoritmo recursivo
 el problema consiste en nodos y accciones y las acciones es pasar de un nodo a otro
 (actuacion de backtraking)
-
+26/09/2019
 ## programacion dinamica
+es un metodo para resolver priblemas de forma optima.
+caracteristicas de un problema para usar DP
+subestructuras optimas
+overlapping de subproblemas: el espacio de los subproblemas es pequeño
+ejemplo de programacion dinamica con el fibinacci
+en divide y venceras hay un enfoque top-down y en DP un subproblema puede ayudar a resolver otro y es un enfoque bottom-up
+memorizacio es lo que diferencia de divide y venceras
+TAREA RESOLVER ALGORITMO DE LA MOCHILA CON ALGORITMO GENETICOS Y PROGRAMACION DINAMICA 2000 CALORIAS MAXIMO
+## ALGORITMOS VORACES
+un algortimo voraz toma la mejor decision en cada momento con la informacion que tiene en ese momento esperando que la opcion que escoja sea vuelva la mas optima
+en algunas ocasiones no va a proveer la solucion optima pero se obtiene una respuesta cercana a la mas optima
+partes para un algortimo voraz
+un conjunto de candidatos
+una funcion de seleccion donde se agrega el mejor candidato en cada iteracion
+flexibilidad de la funcion, determina si un cadidato es parte de la solucion final
+funcion objetiva donde asigne un valor a la solucion o la solucion parcial
+funcion solucion
+## algoritmos probabilisticos
+cuando en una de las fases del algoritmo puede ser ramdon para obtener una solucion cercana a la optima pero con con un input puede tener resultados diferentes
+comparado con los algortimos deterministicos, em los probabilisticos puede fallar o no terminar de ejecutarse.
+tambien puede encontrar diferentes soluciones
+errores en un algoritmo deterministico puede ser causado por un fallo de hardware
+algoritmos numericos: aproxima la solucion de un 90% y entre mas tiempo se ejecute da una mejor solucion
+algoritmo de las vegas: decisiones random y si encuentra una solucion lo notifica
+algoritmo de montecarlo: calcula la solucion correcta con una probabilidad y entre mas se ejecute la respuesta es mas cercana
+
+geek corner
+web page: pagina web en codigo html,xml,js
+pagina estatica
+pagina dinamica: cambia la informacion que consume de una base de datos
+
+web application software que se corre en el web browser
+compuesta por tres capas
+ui
+capa logica
+data
+
+ajax mas usado en web applications
 
 
 
