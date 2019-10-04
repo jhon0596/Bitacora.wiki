@@ -7,3 +7,9 @@ los sectores estan agrupados por clusters()
 ## cabezas de lectura de lectura y escritura
 son una interfaz entre la supeficie magnetica y los componentes electronicos, la cabeza de lectura y escritura convierte bits en pulsos magneticos y viceversa
 traer todas las pista cero es traer todo el cilindro cero
+
+## disco duros
+IDE:incluye una interfaz que incluye  ATA
+serial ata
+SCSI(small computer system interface): conjunto de estandares para conectar computadores con dispositivos.
+SAS(Serial attached)
