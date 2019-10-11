@@ -11,7 +11,15 @@ pone un 1 si el numero de 1 en la cadena es par
 ## Raid 0
 tiene stripping a nivel de bloque, pero no tiene paridad, no tiene mirroring, no tiene redundancia(si no se tiene redundancia no tiene mirroring), permite almacenamiento adicional, necesit minimo 2 discos.
 ## raid 1
+tiene mirriring, no tiene paridad dedicada, no tiene striping minimo dos discos tiene redundancia
+## raid 2
+no se usa normalmente, tiene striping a nivel de bit, tiene un disco para paridad dedicada
 ## raid 3
+tiene striping a nivel de byte, tiene un disco de paridad dedicada, no es comun
 ## raid 4
+striping a nivel de bloque, tiene paridad, los archivos son distribuido en los discos, tiene un disco para la paridad dedicada
 ## raid 5
+striping a nivel de bloque, paridad distribuida, tolerancia a fallos minimo dos discos, tiene buen rendimiento, lectura rapida escritura lenta, espacio disponible es (cantida de discos - 1)* el tamñano del disco mas pequeño, mas dispositivos mas eficiente, usa XOR para reconstruir la data
+## raid 6
+striping a nivel de bloque, doble paridad distribuida y tolerancia a fallos
 
