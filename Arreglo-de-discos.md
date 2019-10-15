@@ -22,4 +22,7 @@ striping a nivel de bloque, tiene paridad, los archivos son distribuido en los d
 striping a nivel de bloque, paridad distribuida, tolerancia a fallos minimo dos discos, tiene buen rendimiento, lectura rapida escritura lenta, espacio disponible es (cantida de discos - 1)* el tamñano del disco mas pequeño, mas dispositivos mas eficiente, usa XOR para reconstruir la data
 ## raid 6
 striping a nivel de bloque, doble paridad distribuida y tolerancia a fallos
+## raid 10
+tiene mirriring y striping, la data se escribe en los discos primarios y se clona en los secundarios
+tiene excelente redundancia, es la mejor opcion en aplicaciones criticas
 
