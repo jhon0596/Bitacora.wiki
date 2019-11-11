@@ -1,3 +1,4 @@
+# File System
 Abstracción del ususario(procesos, espacio de memoria. archivos)<OS> hardware
 que es un file system, es una abstracción que proviene el sistema del archivo, los archivos son unidades lógicas creadas por un proceso un archivo es independiente de otro. La información de los archivos sea persistente y no es afectado por otro proceso.
 Tipos de sistemas de archivos: Ext2, Ext3(linux), NTFS, FAT, FAT32(windows)
