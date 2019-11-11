@@ -1,5 +1,5 @@
 # File System
-Abstracción del ususario(procesos, espacio de memoria. archivos)<OS> hardware
+Abstracción del usuario(procesos, espacio de memoria. archivos)<OS> hardware
 que es un file system, es una abstracción que proviene el sistema del archivo, los archivos son unidades lógicas creadas por un proceso un archivo es independiente de otro. La información de los archivos sea persistente y no es afectado por otro proceso.
 Tipos de sistemas de archivos: Ext2, Ext3(linux), NTFS, FAT, FAT32(windows)
 los programadores usan una API para interactuar con el file system
@@ -7,9 +7,9 @@ los programadores usan una API para interactuar con el file system
 * persistencia
 * velocidad
 * capacidad de almacenamiento
-* sharing: compartir informacion de mis archivos
+* sharing: compartir información de mis archivos
 * proteger archivos
-* facil de usar
+* fácil de usar
 * accceso random
 
 ### Terminología
@@ -27,7 +27,7 @@ Una abstracción que nos permite ver la información que hay en el disco, oculta
 * árbol de records: los records no son del mismo tamaño y tienen un key asociado
 
 ### Diferentes tipos de archivos
-* archivos regulares: almacenan informacion del usuario
+* archivos regulares: almacenan información del usuario
 * directorios: mantienen la estructura del file system
 * archivos de caracteres especiales: se relacionan con I/O para interactuar con impresoras y redes
 * archivos binarios: permiten ejecutar programas
@@ -45,7 +45,7 @@ Sector 0 del disco es llamado master boot record(MBR) y se una para el boot de l
 
 ### Acceso secuencial
 Asignación contigua todos lo bloques están seguidos uno del otro, su problema es la fragmentario
-Lista enlazada los los bloques de discos estan en una lista donde almacena los archivos, no hay acceso random
+Lista enlazada los los bloques de discos están en una lista donde almacena los archivos, no hay acceso random
 
 ### Acceso aleatorio
-iNodos asocia el archivos conuna estructura de datos con una lista de atributos y la dirección del disco para ese bloque del archivo el inodo esta en memoria cuando el archivo esta abierto
+iNodos asocia el archivos con una estructura de datos con una lista de atributos y la dirección del disco para ese bloque del archivo el inodo esta en memoria cuando el archivo esta abierto
