@@ -26,7 +26,7 @@ Asociado a herencia, modificar un comportamiento del metodo de una clase padre e
 ### overloading 
 puede tener diferentes tipos de parametros y en cantidad de parametros y tienen el mismo nombre
 ### Polimorfismo
-se da cuando se tiene override y overloading, se da en tiempo de ejecución, se asocia el método en el momento de la solicitud.
+se da cuando se tiene override y overloading, se da en tiempo de ejecución, se asocia el método en el momento de la solicitud.propositopropositoproposito
 ### Composición de objeto
 se reutiliza los objetos a través de la herencia y composición 
 ### acoplamiento y cohesión
@@ -72,7 +72,7 @@ diagrama de secuencia(modelo dinámico)
 * se utiliza para formalizar el comportamiento del sistema, viendo la comunicación entre los objetos para la solicitud del usuario
 
 
-12/09/2019
+
 ## patrones de diseño
 * es una regularidad incernible en el mundo 
 * es una solución general re utilizable a un problema común en un contexto especifico en el contexto de diseño de software
@@ -93,7 +93,8 @@ diagrama de secuencia(modelo dinámico)
 * interacción entre clases u objetos para agregar una nueva funcionalidad.
 
 ### builder 
-* separa la construcción de un objeto completo en partes  
+* Propósito: separa la construcción de un objeto completo en partes
+* Estructura: buscar imagen  
 
 ### facade 
 * interfaz unificada para las interfaces de subsistemas
