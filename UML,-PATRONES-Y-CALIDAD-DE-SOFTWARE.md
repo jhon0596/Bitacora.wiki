@@ -42,7 +42,7 @@ entre 1989 y 1994 había mas de 50 formas de modelar software en medio del caos 
 * booch
 * Rumbaugh
 * Jacobson
-1996 sale la primera versión de uml
+1996 sale la primera versión de umlcreacionales
 ### porque es necesario modelar?
 * comunicar en caso de que alguien deje el proyecto
 * visualización y controlar
@@ -99,7 +99,7 @@ diagrama de secuencia(modelo dinámico)
 ### facade 
 * interfaz unificada para las interfaces de subsistemas
 ### adapter
-* convierte que dos objetos o clases que no son compatibles se comuniquen
+* convierte que dos objetos o clases que no son compatibcreacionalesles se comuniquen
 patrones de comportamiento
 
 ### observer
@@ -116,7 +116,7 @@ patrones de comportamiento
 cuando se habla de calidad se habla de calidad en el proceso y calidad en el producto
 ### QA: quality assurance. 
 * actividades diseñadas para que el proceso de desarrollo o mantenimiento, con el finalidad de garantizar el objetivo del producto(auditoria)
-### QC: quality 
+### QC: quality control
 * control actividades diseñadas para evaluar el desarrollo del producto.
 ### testing 
 * parte del qc, proceso que se ejecuta en el sistema para identificar defectos
@@ -129,7 +129,7 @@ qa y qc es esencial para crear código de calidad
 *se divide en cuatro partes: calidad del modelo, métricas internas, métricas externas y calidad en el uso de métricas. Enfocado en el producto no en el proceso.
 * atributos internos: la estructura del software, código, la arquitectura(atributos estáticos).
 * atributos externos: como el sistemas se comporta ante ciertas circunstancias.
-* atributos hacia funcionalidad, confiabilidad, usabilidad(que tan fácil es entender el sistema), eficiencia(cuantos recursos usa y de manera adecuada), mantenimiento y potabilidad(su sistema trasladado de un ambiente a otro).
+* atributos hacia funcionalidad, confiabilidad, usabilidad(que tan fácil es entender el sistema), eficiencia(cuantos recursos usa y de manera adecuada), mantenimiento y portabilidad(su sistema trasladado de un ambiente a otro).
 ###  Testing
 *proceso de ejecutar un programa para identificar errores.
 *testing es caro en tiempo y dinero. sino se aplica puede provocar errores potenciales
