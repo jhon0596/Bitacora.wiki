@@ -134,8 +134,8 @@ qa y qc es esencial para crear código de calidad
 *proceso de ejecutar un programa para identificar errores.
 *testing es caro en tiempo y dinero. sino se aplica puede provocar errores potenciales
 *test driven desing codifica primero las pruebas antes del código real
-*prueba de caja negra: ve el programa como una caja negra, se aplica una serie de pruebas para probar el programa tenga un comportamiento adecuado. Las pruebas diseñadas se basan en la especificación del programa. Para encontrar errores se aplica pruebas exhaustivas. se debe de encontrar el máximo numero de errores encontrados en un finito casos de pruebas
-* prueba de caja blanca: nos permite examinar la estructura interna de in programa, deriva casos de prueba de acuerdo a la estructura del código. trata de ejecutar la mayoría del código al menos una vez. Existen varia tipos de pruebas
+*prueba de caja negra: ve el programa como una caja negra, se aplica una serie de pruebas para probar el programa tenga un comportamiento adecuado. Las pruebas diseñadas se basan en la especificación del programa. Para encontrar errores se aplica pruebas exhaustivas. Se debe de encontrar el máximo numero de errores encontrados en un finito casos de pruebas
+* prueba de caja blanca: nos permite examinar la estructura interna de un programa, deriva casos de prueba de acuerdo a la estructura del código. trata de ejecutar la mayoría del código al menos una vez. Existen varios tipos de pruebas
 ### también existen niveles de pruebas
 * pruebas unitarias, pruebas de integración, pruebas de interfaces de componentes, pruebas de sistema
 ###  pruebas unitarias. 
@@ -152,7 +152,7 @@ qa y qc es esencial para crear código de calidad
 * complejidad innecesaria: contiene elementos que casi no se usan.
 * repetición innecesaria: estructuras repetidas que se pueden poner en un solo lugar.
 * opacidad: el código es difícil de entender
-
+### Principios de diseño para que el software no "apeste"
 
 
 
