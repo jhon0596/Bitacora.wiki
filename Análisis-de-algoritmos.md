@@ -20,6 +20,7 @@ Efectivo que los hace y eficiencia que lo hace de la mejor manera.
 ### 
 Metodología para estimar el consumo de recursos de un algoritmo.
 Evaluar si es sustentable a varias aplicaciones.
+Comparar un algoritmo con otro
 Clasificación de problemas y asignarle una dificultad
 Se puede predecir el rendimiento, para mejorar su funcionamiento
 ## Factores que afectan
@@ -37,7 +38,7 @@ Se puede predecir el rendimiento, para mejorar su funcionamiento
 * Espacio: cuanto espacio requiere
 ## Métodos
 ### 
-* Empírico
+* Empírico (Benchmark)
 * Simulación (simulación de datos, casos de prueba)
 * Analítico (modelo matemático)
 ## Complejidad computacional
@@ -46,8 +47,9 @@ Se puede predecir el rendimiento, para mejorar su funcionamiento
 * Complejidad de espacio
 ## Complejidad en tiempo
 ### 
-Depende del tamaño del algoritmo, operaciones primitivas(base). Estimación de operaciones elementales, analizar donde crece la función. Se analiza el mejor, el peor y el caso intermedio, segun el nivel de complejidad.
-## Notación Asintética
+Depende del tamaño del algoritmo, operaciones primitivas(base). Estimación de operaciones elementales, analizar donde crece la función. Se analiza el mejor, el peor y el caso intermedio, según el nivel de complejidad.
+Instrucciones elementales con un valor "T" de tiempo
+## Notación Asintotica
 ###
 Analizar el limite del algoritmo(variar el input, hacer el input mas grande, entre otras situaciones).
 La notación esta dada por el Big O.
